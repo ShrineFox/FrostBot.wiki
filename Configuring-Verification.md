@@ -1,5 +1,5 @@
 # Verification.xml
-[One of the XML files](https://github.com/Amicitia/JackFrost-Bot/wiki/Configuring-Servers) you need to edit is Verification.xml, used for setting up a channel that new users must read and reply to successfully in order to gain the Member Role. By restricting the permissions of users without this role, you can prevent them from reading or typing in other areas of the server until they are verified.
+[One of the XML files](https://github.com/Amicitia/JackFrost-Bot/wiki/Configuring-Servers) you need to edit is Verification.xml, used for setting up a channel that new users must read and reply to successfully in order to gain the Member Role. By restricting the permissions of users without this role, you can prevent them from reading or typing in other areas of the server until they are verified.  
 ![Verified](https://i.imgur.com/GGOXSMG.gif)
 ## Enabled
 If this is set to **true**, all messages that do not match the _Verification Message_ are automatically deleted in the _Verification Channel_. If it's set to **false**, the bot will no longer delete messages in this channel or grant roles upon successful verification.
