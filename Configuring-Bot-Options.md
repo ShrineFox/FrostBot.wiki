@@ -15,8 +15,8 @@ When users receive warnings, the bot checks to see if their overall number of wa
 **WelcomeMessage** is the text that the bot will ping a user with on join (if enabled).  
 All of the above (except the icon url) can use Discord markup.
 ## Markov
-These settings relate to the Markov command, which jumbles old server messages into new sentences for fun.
-**AutoMarkov** (off by default) allows the bot to reply to incoming messages with a new markov message.
-**Bot Channel Only** (off by default) restricts auto-markov to the bot channel.
-**AutoMarkov Frequency** is a percentage out of 100 of how often the bot should reply with a markov message.
+These settings relate to the Markov command, which jumbles old server messages into new sentences for fun.  
+**AutoMarkov** (off by default) allows the bot to reply to incoming messages with a new markov message.  
+**Bot Channel Only** (off by default) restricts auto-markov to the bot channel.  
+**AutoMarkov Frequency** is a percentage out of 100 of how often the bot should reply with a markov message.  
 **Minimum Length** is the number of characters a markov message should ideally have. Keep in mind that if it can't generate a message of this length, it will fall back to the default.
