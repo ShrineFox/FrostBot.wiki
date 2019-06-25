@@ -11,4 +11,4 @@ Each subfolder contains XML files with settings for each server. In case there's
 [Filters.xml](https://github.com/Amicitia/JackFrost-Bot/wiki/Configuring-Filters)  
 [Info.xml](https://github.com/Amicitia/JackFrost-Bot/wiki/Configuring-Info)  
 [Roles.xml](https://github.com/Amicitia/JackFrost-Bot/wiki/Configuring-Roles)  
-[Verification.xml]https://github.com/Amicitia/JackFrost-Bot/wiki/Configuring-Verification)
+[Verification.xml](https://github.com/Amicitia/JackFrost-Bot/wiki/Configuring-Verification)
