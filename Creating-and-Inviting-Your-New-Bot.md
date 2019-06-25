@@ -14,4 +14,4 @@
 ![Token](https://i.imgur.com/5QOvHXO.png)
 Download and extract the [latest Release zip](https://github.com/Amicitia/JackFrost-Bot/releases). Paste your token into token.txt and save.  
   
-The bot is now ready to run!
+The bot is now ready to run! Check out [Configuring Servers](https://github.com/Amicitia/JackFrost-Bot/wiki/Configuring-Servers) for info on what to do next.
