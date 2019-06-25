@@ -1,5 +1,6 @@
 # Info.xml
 [One of the XML files](https://github.com/Amicitia/JackFrost-Bot/wiki/Configuring-Servers) you need to edit is Info.xml, which keeps track of embeddable descriptions/links users can look up using the `?about <keyword>` command. A list of keywords can also be shown using `?list`.
+![Lists](https://i.imgur.com/1VtBD4Z.gif)
 ## Keywords
 These should be separated by a comma and a space, like: `example, example2`. Both `?about example` and `?about example2` would show users the same embedded description and set of links.
 ## About
