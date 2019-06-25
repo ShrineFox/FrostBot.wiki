@@ -3,6 +3,7 @@ When you first run the bot, it should create a "Servers" folder containing a "Se
 Each subfolder contains XML files with settings for each server. In case there's multiple, you can open Servers.xml with Notepad++ to see the ID of each server (or you can copy it on Discord using [Developer Mode](https://discordia.me/developer-mode)).
 ![Edit](https://i.imgur.com/HlIWTaf.png)
 # Each folder should have the following:
+![Xml](https://i.imgur.com/KNXZ6KB.png)
 ## BotOptions.xml
 ## Channels.xml
 ## Commands.xml
@@ -11,4 +12,3 @@ Each subfolder contains XML files with settings for each server. In case there's
 ## Roles.xml
 ## Verification.xml
 ## Warns.xml
-![Xml](https://i.imgur.com/KNXZ6KB.png)
