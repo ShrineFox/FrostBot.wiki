@@ -4,6 +4,7 @@ Each subfolder contains XML files with settings for each server. In case there's
 ![Edit](https://i.imgur.com/HlIWTaf.png)  
 # Each folder should have the following:
 ![Xml](https://i.imgur.com/KNXZ6KB.png)  
+  
 [BotOptions.xml](https://github.com/Amicitia/JackFrost-Bot/wiki/Configuring-Bot-Options)  
 [Channels.xml](https://github.com/Amicitia/JackFrost-Bot/wiki/Configuring-Channels)  
 [Commands.xml](https://github.com/Amicitia/JackFrost-Bot/wiki/Configuring-Commands)  
