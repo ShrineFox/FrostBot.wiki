@@ -1,6 +1,6 @@
 # BotOptions.xml
 [One of the XML files](https://github.com/Amicitia/JackFrost-Bot/wiki/Configuring-Servers) you need to edit is BotOptions.xml, which has an important assortment of general settings for your server.
-##C ommand Prefix
+## Command Prefix
 The Command Prefix is the symbol that goes before every command the bot uses. By default, it's "?" so usage would look something like "?say message". You can change it to any single character, such as "!" or "~". It's up to you.
 ## Warn Levels
 When users receive warnings, the bot checks to see if their overall number of warnings meets one of these thresholds. By default, users get muted after two 2, kicked after 3, and banned after 4. You can set these higher, or even insanely high (like 99) if you only want to issue penalties manually.
